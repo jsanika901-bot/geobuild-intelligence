@@ -1,0 +1,4 @@
+level_id,index,lift_base_ft,slab_top_ft,soffit_ft,clear_height_ft,height_above_grade_ft,supported_by
+L2,1,551.17,567.83,565.746,14.576,18.75,L1-existing-on-grade
+L3,2,567.83,584.5,582.416,14.586,35.42,L2
+L4,3,584.5,601.16,599.076,14.576,52.08,L3

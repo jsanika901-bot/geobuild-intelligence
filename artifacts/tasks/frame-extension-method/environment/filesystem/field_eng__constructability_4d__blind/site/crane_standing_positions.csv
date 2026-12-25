@@ -1,0 +1,4 @@
+position_id,x_ft,y_ft,max_radius_ft,distance_to_power_line_ft
+CP-W,30.0,118.0,140,155.0
+CP-C,98.0,118.0,140,155.0
+CP-E,166.0,118.0,140,155.0

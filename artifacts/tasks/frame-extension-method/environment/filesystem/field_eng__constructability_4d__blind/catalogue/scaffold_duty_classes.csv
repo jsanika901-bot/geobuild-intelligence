@@ -1,0 +1,4 @@
+duty_class,workers_per_bay,worker_allowance_lb,staged_material_lb_per_bay,maximum_intended_load_lb_per_bay
+light,2,250,250,750
+medium,2,250,500,1000
+heavy,3,250,1000,1750

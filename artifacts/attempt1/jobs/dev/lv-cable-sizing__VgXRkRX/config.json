@@ -1,0 +1,39 @@
+{
+    "task": {
+        "path": "/workspaces/ple/runs/geobuild-intelligence-20261224-083648/tasks/lv-cable-sizing"
+    },
+    "trial_name": "lv-cable-sizing__VgXRkRX",
+    "trials_dir": "/workspaces/ple/runs/geobuild-intelligence-20261224-083648/attempt1/jobs/dev",
+    "agent": {
+        "import_path": "kit.harbor_agent:ServeAgent",
+        "model_name": "gemini/gemini-3.5-flash-lite",
+        "kwargs": {
+            "harness": "geobuild-intelligence",
+            "image": "plebench-serve:551e381c46602e78",
+            "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+            "allow": [
+                "generativelanguage.googleapis.com:443"
+            ],
+            "exceptions": [],
+            "run": "f5a67f91a7cb",
+            "deliverables": {
+                "frame-extension-method": [
+                    "/filesystem/field_eng__constructability_4d__blind/output/submission.zip",
+                    "/filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip"
+                ],
+                "lv-cable-sizing": [
+                    "/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip",
+                    "/filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip"
+                ]
+            },
+            "env_file": "/home/codespace/.cache/plebench/.kit/private_env/9917-ff0967a37bba/serve.env"
+        }
+    },
+    "environment": {
+        "import_path": "kit.harbor_docker:KitDockerEnvironment",
+        "extra_docker_compose": [
+            "/workspaces/ple/runs/geobuild-intelligence-20261224-083648/attempt1/task-limits.yaml"
+        ]
+    },
+    "job_id": "5ce33721-0a0d-4bc5-b3a1-674283be7a82"
+}

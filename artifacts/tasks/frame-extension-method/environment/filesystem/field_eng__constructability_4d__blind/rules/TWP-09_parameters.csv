@@ -1,0 +1,32 @@
+parameter,value,unit,clause
+programme_deadline_days,250,days,3.3
+scaffold_capacity_factor,4,x maximum intended load,4.1
+platform_min_width_in,18,in,4.2
+platform_front_edge_max_in,14,in,4.3
+height_to_base_ratio_limit,4,ratio,4.4
+tie_interval_narrow_ft,20,ft,4.4
+tie_interval_wide_ft,26,ft,4.4
+tie_horizontal_interval_max_ft,30,ft,4.4
+allowable_bearing_psf,2000.0,psf,4.5
+rest_platform_interval_ft,35,ft,4.6
+fall_protection_height_ft,10,ft,4.7
+guardrail_min_height_in,38,in,4.7
+guardrail_max_height_in,45,in,4.7
+formwork_psf,10.0,psf,6.1
+live_load_pump_psf,50.0,psf,6.1
+live_load_bucket_psf,75.0,psf,6.1
+protective_deck_psf,15.0,psf,6.1
+form_assembly_depth_ft,0.75,ft,6.1
+construction_wind_psf,12.0,psf,6.2
+notional_lateral_fraction,0.02,of vertical load,6.2
+full_strength_days,28,days,6.3
+reshore_spacing_ft,8.0,ft,6.4
+egress_cores_shored_max,1,stair-core zones,7.3
+crane_shift_hours,10.0,crane hours per day,8.1
+crew_cap,8,gangs,8.2
+shoring_stock_sf,3600.0,sf of soffit,8.3
+scaffold_stock_ft,120.0,ft of face,8.3
+reshore_stock_fraction,0.25,of zone area,8.3
+laydown_capacity_units,16,units,8.4
+table_a_min_approach_ft,10.0,ft,9.2
+programme_day_cost_units,4.0,units per day,10.2

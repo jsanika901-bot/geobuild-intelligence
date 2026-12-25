@@ -1,0 +1,4 @@
+system,base_width_ft,bay_length_ft,frame_height_ft,leg_ultimate_lb,frame_weight_lb,frame_cost_units
+SF-3,3.0,7.0,6.5,6000,65,4
+SF-5,5.0,7.0,6.5,10000,88,6
+SF-7,7.0,10.0,6.5,12000,120,9

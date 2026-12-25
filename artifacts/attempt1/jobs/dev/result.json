@@ -1,0 +1,39 @@
+{
+    "id": "5ce33721-0a0d-4bc5-b3a1-674283be7a82",
+    "started_at": "2026-12-24T08:36:56.509764",
+    "updated_at": "2026-12-24T08:47:29.257476Z",
+    "finished_at": null,
+    "n_total_trials": 2,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 1,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "plebench-serve__gemini-3.5-flash-lite__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.2379
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.2379": [
+                            "frame-extension-method__wvXAz9s"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 1730295,
+        "n_cache_tokens": 1505162,
+        "n_output_tokens": 31009,
+        "cost_usd": null
+    }
+}

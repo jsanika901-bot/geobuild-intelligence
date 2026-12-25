@@ -1,0 +1,4 @@
+component,description,width_in,length_ft,ultimate_capacity_lb,weight_lb,cost_units
+PL-95,fabricated plank,9.5,10.0,1500,45,1
+TIE-1,wall tie assembly,,,,12,2
+XB-1,temporary frame cross-brace,,,4000,34,3

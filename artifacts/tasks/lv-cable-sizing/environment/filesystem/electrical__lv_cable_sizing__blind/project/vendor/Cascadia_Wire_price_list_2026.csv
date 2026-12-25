@@ -1,0 +1,23 @@
+"# Cascadia Wire and Cable - installed unit prices, project P-4210, valid through 31 December 2026"
+# Installed price = material + labour. Conductor labour is pulling labour; termination labour is make-up and connection labour.
+"# Campus quantity break: deduct 6 percent from the installed conductor price (material and labour alike) of the whole project where the total length of conductor installed reaches 38,000 feet. Equipment grounding conductors count toward the total."
+size,cmil,copper_material_usd_per_ft,copper_labor_usd_per_ft,copper_installed_usd_per_ft,aluminium_material_usd_per_ft,aluminium_labor_usd_per_ft,aluminium_installed_usd_per_ft,termination_material_usd_per_set_per_end,termination_labor_usd_per_set_per_end,termination_installed_usd_per_set_per_end
+12,6529,0.218,0.258,0.476,0.149,0.258,0.407,7.31,12.98,20.29
+10,10383,0.259,0.262,0.521,0.162,0.262,0.424,8.07,13.56,21.63
+8,16509,0.323,0.270,0.593,0.179,0.270,0.449,9.30,14.48,23.78
+6,26251,0.425,0.282,0.707,0.208,0.282,0.490,11.25,15.94,27.19
+4,41741,0.588,0.300,0.888,0.255,0.300,0.555,14.35,18.26,32.61
+3,52634,0.703,0.313,1.016,0.288,0.313,0.601,16.52,19.90,36.42
+2,66371,0.847,0.330,1.177,0.329,0.330,0.659,19.27,21.96,41.23
+1,83692,1.029,0.350,1.379,0.382,0.350,0.732,22.74,24.55,47.29
+1/0,105534,1.258,0.377,1.635,0.446,0.377,0.823,27.11,27.83,54.94
+2/0,133076,1.547,0.410,1.957,0.529,0.410,0.939,32.62,31.96,64.58
+3/0,167806,1.912,0.451,2.363,0.634,0.451,1.085,39.56,37.17,76.73
+4/0,211600,2.372,0.504,2.876,0.765,0.504,1.269,48.32,43.74,92.06
+250 kcmil,250000,2.775,0.550,3.325,0.880,0.550,1.430,56.00,49.50,105.50
+300 kcmil,300000,3.300,0.610,3.910,1.030,0.610,1.640,66.00,57.00,123.00
+350 kcmil,350000,3.825,0.670,4.495,1.180,0.670,1.850,76.00,64.50,140.50
+400 kcmil,400000,4.350,0.730,5.080,1.330,0.730,2.060,86.00,72.00,158.00
+500 kcmil,500000,5.400,0.850,6.250,1.630,0.850,2.480,106.00,87.00,193.00
+600 kcmil,600000,6.450,0.970,7.420,1.930,0.970,2.900,126.00,102.00,228.00
+750 kcmil,750000,8.025,1.150,9.175,2.380,1.150,3.530,156.00,124.50,280.50

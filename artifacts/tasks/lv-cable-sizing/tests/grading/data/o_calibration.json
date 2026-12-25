@@ -1,0 +1,7 @@
+{
+ "O_base": 0.188206,
+ "O_max": 0.24627,
+ "gamma": 1,
+ "buffer_cost_fraction": 0.03,
+ "comment": "O' = clip((O - O_base)/(O_max - O_base), 0, 1)^gamma. O_base is the credit of a package one buffer WORSE than the named naive baseline NB-1; O_max the credit of a package one buffer BETTER than gold, so neither endpoint saturates."
+}

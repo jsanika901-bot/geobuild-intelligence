@@ -1,0 +1,23 @@
+[
+  {
+    "source": "/logs/artifacts",
+    "destination": "artifacts/logs/artifacts",
+    "type": "directory",
+    "status": "empty",
+    "service": null
+  },
+  {
+    "source": "/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip",
+    "destination": "artifacts/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip",
+    "type": "file",
+    "status": "ok",
+    "service": null
+  },
+  {
+    "source": "/filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip",
+    "destination": "artifacts/filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip",
+    "type": "file",
+    "status": "failed",
+    "service": null
+  }
+]

@@ -1,0 +1,1780 @@
+{
+ "comment": "electrical / lv_cable_sizing register map. A family is REGISTERED when at least one of its requirement rows is matched on document + clause (+ value where the requirement defines one). Every shipped document that states a rule is listed as a source for it, not only the one the gold register cites. Precision counts only rows that should NOT have been filed: a superseded or out-of-scope document cited as governing, or a document that is not in the corpus at all. A row citing a document the corpus itself adopts by reference but does not ship (NFPA 70, ANSI C57.96, IEEE C2) is NEUTRAL: it is neither a match nor a precision fault, because citing the adopted code is correct engineering practice and the shipped criteria are what the grader can check. UFC 1-200-01 is SHIPPED and is a corpus document; the IBC / ICC codes and ASHRAE 90.1 are tolerated (adopted by reference, never shipped). D2 and D4 are HARD, so every requirement that states their engineering (RQ-13, RQ-14; RQ-06, RQ-08, RQ-25) registers them, not only the deliverable clause RQ-30. RQ-32 registers F23, the codes of record. RQ-19 (F15) also accepts NFPA 70 Table 250.122 cited by name as its document, because EDS-26 5.7 sizes the grounding conductor by that table and ships no table of its own; the code stays a tolerated document for every other row. RQ-03's EDS-26 2.2 source carries no value - that clause states the RULE (service conductors sized to the main bus) and the 2000 A bus rating is stated in the equipment schedule. RQ-25 also lists EDS-26 6.2, which states the one-set-per-duct / one-circuit-per-duct rule in the same words as the spec.",
+ "doc_aliases": {
+  "world_files/project/criteria/UFC_1-200-01_DoD_Building_Code_2024-12-17.pdf": [
+   "ufc 1-200-01",
+   "ufc 1 200 01",
+   "1-200-01",
+   "dod building code",
+   "ufc1-200-01"
+  ],
+  "world_files/project/criteria/UFC_3-501-01_Electrical_Engineering_2024-11-27.pdf": [
+   "ufc 3-501-01",
+   "ufc 3 501 01",
+   "3-501-01",
+   "electrical engineering",
+   "ufc3-501-01"
+  ],
+  "world_files/project/criteria/UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf": [
+   "ufc 3-520-01",
+   "ufc 3 520 01",
+   "3-520-01",
+   "interior electrical systems"
+  ],
+  "world_files/project/owner/NSA-WR_EDS-26_electrical_design_standard_rev4.pdf": [
+   "eds-26",
+   "eds 26",
+   "electrical design standard",
+   "nsa-wr eds-26",
+   "owner design standard",
+   "design standard rev 4",
+   "eds-26 rev 4"
+  ],
+  "world_files/project/specs/26_05_19_low_voltage_conductors.pdf": [
+   "26 05 19",
+   "260519",
+   "low-voltage electrical power conductors",
+   "low voltage conductors",
+   "section 26 05 19"
+  ],
+  "world_files/project/specs/26_05_33_raceways_and_boxes.pdf": [
+   "26 05 33",
+   "260533",
+   "raceways and boxes",
+   "section 26 05 33"
+  ],
+  "world_files/project/specs/26_24_16_panelboards.pdf": [
+   "26 24 16",
+   "262416",
+   "panelboards",
+   "section 26 24 16"
+  ],
+  "world_files/project/schedules/P-4210_equipment_schedule.xlsx": [
+   "equipment schedule",
+   "p-4210 equipment schedule"
+  ],
+  "world_files/project/schedules/P-4210_connected_load_schedule.xlsx": [
+   "connected load schedule",
+   "load schedule"
+  ],
+  "world_files/project/schedules/P-4210_motor_schedule.xlsx": [
+   "motor schedule",
+   "motor and packaged equipment schedule"
+  ],
+  "world_files/project/site/GEO-4210-T_thermal_resistivity_report.pdf": [
+   "geo-4210-t",
+   "geo 4210 t",
+   "thermal resistivity report",
+   "thermal resistivity investigation",
+   "geotechnical thermal report"
+  ],
+  "world_files/project/site/M-501-C_ambient_temperature_coordination_memo.pdf": [
+   "m-501-c",
+   "m 501 c",
+   "ambient temperature coordination",
+   "mechanical coordination memorandum",
+   "coordination memorandum"
+  ],
+  "world_files/project/site/NOAA_daily_normals_1991-2020_USW00003145.csv": [
+   "noaa",
+   "daily normals",
+   "usw00003145",
+   "station record",
+   "climate record",
+   "station climate record",
+   "normals"
+  ],
+  "world_files/project/site/WRPU_service_availability_letter.pdf": [
+   "wrpu",
+   "service availability",
+   "utility letter",
+   "service availability letter"
+  ],
+  "world_files/project/vendor/Cascadia_Wire_engineering_data_2026.pdf": [
+   "cascadia",
+   "cascadia wire",
+   "engineering data",
+   "cable engineering data",
+   "section 4"
+  ],
+  "world_files/project/vendor/Cascadia_Wire_price_list_2026.csv": [
+   "price list",
+   "cascadia wire price list",
+   "installed unit prices"
+  ],
+  "world_files/project/procurement/P-4210_unit_price_book_2026.xlsx": [
+   "unit price book",
+   "price book"
+  ],
+  "world_files/project/drawings/E-601_one_line_diagram.dxf": [
+   "e-601",
+   "e 601",
+   "one-line diagram",
+   "one line diagram"
+  ],
+  "world_files/project/drawings/E-611_level_1_power_plan.dxf": [
+   "e-611",
+   "level 1 power plan"
+  ],
+  "world_files/project/drawings/E-612_level_2_power_plan.dxf": [
+   "e-612",
+   "level 2 power plan"
+  ],
+  "world_files/project/drawings/E-613_roof_power_plan.dxf": [
+   "e-613",
+   "roof power plan"
+  ],
+  "world_files/project/drawings/E-615_site_electrical_plan.dxf": [
+   "e-615",
+   "site electrical plan"
+  ],
+  "world_files/project/drawings/E-616_building_4212_power_plan.dxf": [
+   "e-616",
+   "building 4212 power plan"
+  ],
+  "world_files/project/drawings/E-618_riser_diagram.dxf": [
+   "e-618",
+   "riser diagram"
+  ],
+  "world_files/project/drawings/E-619_duct_bank_sections.dxf": [
+   "e-619",
+   "duct bank section",
+   "duct bank sections"
+  ],
+  "world_files/project/drawings/G-001_code_of_record_and_general_notes.dxf": [
+   "g-001",
+   "g 001",
+   "g001",
+   "code of record",
+   "codes of record",
+   "general notes"
+  ]
+ },
+ "distractor_docs": [
+  "meridian",
+  "meridian cable",
+  "eds-26 rev 2",
+  "eds 26 rev 2",
+  "rev 2",
+  "revision a",
+  "e-601 rev a",
+  "fire alarm",
+  "e-401",
+  "geo-4210-a"
+ ],
+ "non_governing_markers": [
+  "superseded",
+  "not used",
+  "reference only",
+  "not governing",
+  "not the basis of design",
+  "excluded",
+  "rejected",
+  "distractor",
+  "not current",
+  "cited for context"
+ ],
+ "requirements": [
+  {
+   "id": "RQ-01",
+   "families": [
+    "F01"
+   ],
+   "values": [
+    8
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "4.2.4",
+      "4.2",
+      "4",
+      "circuit lengths",
+      "termination allowance"
+     ]
+    },
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-6.3.2",
+      "3-6.3",
+      "3-6",
+      "routing",
+      "right angles"
+     ]
+    }
+   ],
+   "content": "circuit length is the plan run at right angles plus every vertical rise plus  an 8 ft termination allowance at each end ft"
+  },
+  {
+   "id": "RQ-02",
+   "families": [
+    "F02",
+    "F03"
+   ],
+   "values": [
+    125,
+    1.25
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "2.1",
+      "2",
+      "continuous load",
+      "load basis"
+     ]
+    },
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.3.3",
+      "3-2.3.2",
+      "3-2.3",
+      "3-2",
+      "load analysis",
+      "load analysis criteria"
+     ]
+    }
+   ],
+   "content": "conductors sized for 125 percent of the continuous load and not less than  the device rating percent"
+  },
+  {
+   "id": "RQ-03",
+   "families": [
+    "F20"
+   ],
+   "values": [
+    2000
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.3.3",
+      "3-2.3.2",
+      "3-2.3",
+      "3-2",
+      "service entrance",
+      "main bus",
+      "load analysis criteria"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "2.2",
+      "2",
+      "service entrance"
+     ],
+     "values": null
+    },
+    {
+     "doc": [
+      "equipment schedule",
+      "p-4210 equipment schedule"
+     ],
+     "clause": [
+      "msb-1",
+      "bus ampacity",
+      "equipment schedule"
+     ]
+    }
+   ],
+   "content": "service-entrance conductors sized to the ampacity of the main bus, not the  device A"
+  },
+  {
+   "id": "RQ-04",
+   "families": [
+    "F04"
+   ],
+   "values": [
+    60,
+    75,
+    100
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-6.3.1",
+      "3-6.3",
+      "3-6",
+      "conductors",
+      "baseline requirements"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.5",
+      "5",
+      "termination temperature limit"
+     ]
+    }
+   ],
+   "content": "ampacity taken from the 60 C column at 100 A and below and the 75 C column  above 100 A degC"
+  },
+  {
+   "id": "RQ-05",
+   "families": [
+    "F14"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "equipment schedule",
+      "p-4210 equipment schedule"
+     ],
+     "clause": [
+      "lug",
+      "terminals",
+      "largest conductor",
+      "equipment schedule"
+     ]
+    },
+    {
+     "doc": [
+      "26 24 16",
+      "262416",
+      "panelboards",
+      "section 26 24 16"
+     ],
+     "clause": [
+      "2.2",
+      "2",
+      "terminations",
+      "2.6"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "3.3",
+      "3",
+      "terminations"
+     ]
+    }
+   ],
+   "content": "conductor size and number of sets within the listed terminations of the  equipment"
+  },
+  {
+   "id": "RQ-06",
+   "families": [
+    "F05",
+    "D4"
+   ],
+   "values": [
+    100,
+    1.0
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.3.3",
+      "3-2.3.2",
+      "3-2.3",
+      "3-2",
+      "neher-mcgrath",
+      "load analysis",
+      "load analysis criteria"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.3",
+      "5.3.4",
+      "5",
+      "duct bank",
+      "neher-mcgrath"
+     ]
+    }
+   ],
+   "content": "underground circuits by Neher-McGrath at a load factor of 100 percent percent"
+  },
+  {
+   "id": "RQ-07",
+   "families": [
+    "F05"
+   ],
+   "values": [
+    0.6,
+    0.6
+   ],
+   "tol_rel": 0.05,
+   "sources": [
+    {
+     "doc": [
+      "geo-4210-t",
+      "geo 4210 t",
+      "thermal resistivity report",
+      "thermal resistivity investigation",
+      "geotechnical thermal report"
+     ],
+     "clause": [
+      "2.2",
+      "2",
+      "thermal backfill",
+      "results"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.3.1",
+      "5.3",
+      "5",
+      "constants"
+     ]
+    }
+   ],
+   "content": "earth thermal resistivity of the thermal backfill surrounding the encasement K.m/W"
+  },
+  {
+   "id": "RQ-08",
+   "families": [
+    "F17",
+    "D4"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "e-619",
+      "duct bank section",
+      "duct bank sections"
+     ],
+     "clause": [
+      "e-619",
+      "section",
+      "duct bank",
+      "reserved"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "6.2",
+      "duct banks",
+      "6"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 33",
+      "260533",
+      "raceways and boxes"
+     ],
+     "clause": [
+      "3.2",
+      "duct banks",
+      "reserved"
+     ],
+     "values": null
+    }
+   ],
+   "content": "duct bank geometry, cover and reserved ducts as sectioned"
+  },
+  {
+   "id": "RQ-09",
+   "families": [
+    "F06"
+   ],
+   "values": [
+    1030,
+    0.6,
+    4
+   ],
+   "tol_rel": 0.02,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.4",
+      "5",
+      "free air",
+      "tray",
+      "solar"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 33",
+      "260533",
+      "raceways and boxes",
+      "section 26 05 33"
+     ],
+     "clause": [
+      "2.3",
+      "2",
+      "cable tray"
+     ]
+    },
+    {
+     "doc": [
+      "cascadia",
+      "cascadia wire",
+      "engineering data",
+      "cable engineering data",
+      "section 4"
+     ],
+     "clause": [
+      "4.1",
+      "4",
+      "free air",
+      "how these tables were computed"
+     ],
+     "values": null
+    }
+   ],
+   "content": "sun-exposed tray ampacity includes solar gain W/m2"
+  },
+  {
+   "id": "RQ-10",
+   "families": [
+    "F18"
+   ],
+   "values": [
+    90,
+    0.9
+   ],
+   "tol_rel": 0.02,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "6.3.2",
+      "6.3",
+      "6",
+      "tray fill",
+      "cable tray"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 33",
+      "260533",
+      "raceways and boxes",
+      "section 26 05 33"
+     ],
+     "clause": [
+      "3.5",
+      "3",
+      "tray fill"
+     ],
+     "values": null
+    }
+   ],
+   "content": "sum of cable diameters not more than 90 percent of the usable tray width percent"
+  },
+  {
+   "id": "RQ-11",
+   "families": [
+    "F07"
+   ],
+   "values": [
+    25,
+    30,
+    78
+   ],
+   "tol_rel": 0.02,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.2",
+      "5",
+      "raceway",
+      "ambient correction"
+     ]
+    },
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-6.3.2",
+      "3-6.3",
+      "3-6",
+      "ambient temperature"
+     ]
+    },
+    {
+     "doc": [
+      "cascadia",
+      "cascadia wire",
+      "engineering data",
+      "cable engineering data",
+      "section 4"
+     ],
+     "clause": [
+      "4.5",
+      "4.6",
+      "4",
+      "correction factors",
+      "adjustment factors"
+     ]
+    }
+   ],
+   "content": "ambient correction and conductor adjustment applied, ambient not below 25 C degC"
+  },
+  {
+   "id": "RQ-12",
+   "families": [
+    "F07"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "m-501-c",
+      "m 501 c",
+      "ambient temperature coordination",
+      "mechanical coordination memorandum",
+      "coordination memorandum"
+     ],
+     "clause": [
+      "m-501-c",
+      "ambient",
+      "memorandum",
+      "coordination",
+      "table",
+      "design maximum ambient",
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   ],
+   "content": "design ambient temperature of the space the raceway passes through degC"
+  },
+  {
+   "id": "RQ-13",
+   "families": [
+    "F08",
+    "D2"
+   ],
+   "values": [
+    3
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.7 permitted voltage drop",
+      "3-2.7.1",
+      "3-2.7.4",
+      "3-2.7",
+      "3-2",
+      "permitted voltage drop",
+      "voltage drop"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.6",
+      "5",
+      "voltage drop"
+     ]
+    }
+   ],
+   "content": "feeders limited to 3 percent and branch circuits to 3 percent percent"
+  },
+  {
+   "id": "RQ-14",
+   "families": [
+    "F09",
+    "D2"
+   ],
+   "values": [
+    5
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.7.4.2",
+      "3-2.7.4",
+      "3-2.7",
+      "starting point",
+      "permitted voltage drop",
+      "cumulative"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.6",
+      "5",
+      "voltage drop"
+     ]
+    }
+   ],
+   "content": "cumulative voltage drop at the load not more than 5 percent from the  calculation starting point percent"
+  },
+  {
+   "id": "RQ-15",
+   "families": [
+    "F10"
+   ],
+   "values": [
+    100,
+    6,
+    80
+   ],
+   "tol_rel": 0.02,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.7.4.3",
+      "3-2.7.4",
+      "3-2.7",
+      "load estimations",
+      "feeder loads",
+      "branch circuit loads"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "2.3",
+      "2",
+      "loads assumed for voltage drop"
+     ]
+    },
+    {
+     "doc": [
+      "connected load schedule",
+      "load schedule"
+     ],
+     "clause": [
+      "circuit class",
+      "connected load schedule"
+     ]
+    }
+   ],
+   "content": "voltage-drop load by circuit class: device rating for feeders, transformer  output for secondary feeders plus 6 percent on the primary, FLA for motor  and air-conditioning equipment, 80 percent of capacity for receptacles percent"
+  },
+  {
+   "id": "RQ-16",
+   "families": [
+    "F11"
+   ],
+   "values": [
+    5,
+    15,
+    695
+   ],
+   "tol_rel": 0.02,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "4.6.3",
+      "4.6",
+      "4",
+      "fire pump"
+     ]
+    },
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.7.4.3.2",
+      "3-2.7.4.3",
+      "3-2.7.4",
+      "fire pumps",
+      "695"
+     ]
+    },
+    {
+     "doc": [
+      "motor schedule",
+      "motor and packaged equipment schedule"
+     ],
+     "clause": [
+      "fp-1",
+      "locked-rotor",
+      "motor schedule"
+     ]
+    }
+   ],
+   "content": "fire pump voltage drop 5 percent running and 15 percent at locked rotor percent"
+  },
+  {
+   "id": "RQ-17",
+   "families": [
+    "F12"
+   ],
+   "values": [
+    6,
+    4
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-6.3.1",
+      "3-6.3",
+      "3-6",
+      "conductors"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "3.2",
+      "3",
+      "material"
+     ]
+    }
+   ],
+   "content": "#6 AWG and smaller copper; aluminium permitted #4 AWG and larger AWG"
+  },
+  {
+   "id": "RQ-18",
+   "families": [
+    "F13"
+   ],
+   "values": [
+    12,
+    20
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-6.3.1",
+      "3-6.3",
+      "3-6",
+      "conductors"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "3.4.1",
+      "3.4",
+      "3",
+      "minimum"
+     ]
+    }
+   ],
+   "content": "minimum #12 AWG conductor and 20 A branch device AWG"
+  },
+  {
+   "id": "RQ-19",
+   "families": [
+    "F15"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "5.7",
+      "5",
+      "equipment grounding"
+     ]
+    },
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "3-2.7.2",
+      "3-2.7",
+      "3-2",
+      "equipment grounding conductor",
+      "250.122",
+      "250"
+     ]
+    },
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-2.13",
+      "3-2",
+      "adjustable trip devices",
+      "equipment grounding conductor"
+     ],
+     "values": null
+    },
+    {
+     "doc": [
+      "nfpa 70",
+      "nfpa70",
+      "national electrical code",
+      "nec",
+      "nfpa 70 table 250.122"
+     ],
+     "clause": [
+      "table 250.122",
+      "250.122(b)",
+      "250.122",
+      "250",
+      "equipment grounding conductor"
+     ]
+    }
+   ],
+   "content": "equipment grounding conductor sized by device rating and increased in the same circular-mil ratio as the phase conductor"
+  },
+  {
+   "id": "RQ-20",
+   "families": [
+    "F16"
+   ],
+   "values": [
+    40,
+    2.8,
+    3.2
+   ],
+   "tol_rel": 0.02,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "6.1",
+      "6",
+      "conduit fill"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 33",
+      "260533",
+      "raceways and boxes",
+      "section 26 05 33"
+     ],
+     "clause": [
+      "2.4",
+      "2",
+      "3.2",
+      "underground duct",
+      "3"
+     ],
+     "values": null
+    }
+   ],
+   "content": "conduit fill not more than 40 percent, jam ratio 2.8 to 3.2 avoided percent"
+  },
+  {
+   "id": "RQ-21",
+   "families": [
+    "F19"
+   ],
+   "values": [
+    5
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "3.4.2",
+      "3.4",
+      "3",
+      "size standardisation",
+      "standardization"
+     ]
+    }
+   ],
+   "content": "not more than five distinct phase-conductor sizes larger than #1 AWG sizes"
+  },
+  {
+   "id": "RQ-22",
+   "families": [
+    "F21"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "8",
+      "cost basis"
+     ]
+    },
+    {
+     "doc": [
+      "price list",
+      "cascadia wire price list",
+      "installed unit prices"
+     ],
+     "clause": [
+      "price list",
+      "quantity break",
+      "installed price"
+     ]
+    },
+    {
+     "doc": [
+      "unit price book",
+      "price book"
+     ],
+     "clause": [
+      "unit price",
+      "price book",
+      "conduit"
+     ]
+    }
+   ],
+   "content": "installed cost evaluated on the project price list including the campus  quantity break USD"
+  },
+  {
+   "id": "RQ-23",
+   "families": [
+    "F22"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "1",
+      "scope",
+      "supersedes"
+     ]
+    },
+    {
+     "doc": [
+      "e-601",
+      "e 601",
+      "one-line diagram",
+      "one line diagram"
+     ],
+     "clause": [
+      "e-601",
+      "revision c",
+      "one-line"
+     ]
+    }
+   ],
+   "content": "EDS-26 Rev 4 supersedes Rev 2 in its entirety"
+  },
+  {
+   "id": "RQ-24",
+   "families": [
+    "F14"
+   ],
+   "values": [
+    6
+   ],
+   "tol_rel": 0.01,
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "3.4.4",
+      "3.4",
+      "3",
+      "parallel sets"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 19",
+      "260519",
+      "low-voltage electrical power conductors",
+      "low voltage conductors",
+      "section 26 05 19"
+     ],
+     "clause": [
+      "3.1",
+      "3",
+      "parallel conductors"
+     ],
+     "values": null
+    }
+   ],
+   "content": "not more than six parallel sets per circuit sets"
+  },
+  {
+   "id": "RQ-25",
+   "families": [
+    "F17",
+    "D4"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "26 05 33",
+      "260533",
+      "raceways and boxes",
+      "section 26 05 33"
+     ],
+     "clause": [
+      "3.2",
+      "duct banks",
+      "one circuit per duct",
+      "3"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "6.2",
+      "6",
+      "duct banks",
+      "one circuit per duct",
+      "one duct"
+     ]
+    }
+   ],
+   "content": "one three-phase circuit per duct; reserved ducts left empty circuit"
+  },
+  {
+   "id": "RQ-26",
+   "families": [
+    "S01",
+    "S03"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "7.1",
+      "wire schedule sheet",
+      "7",
+      "deliverables",
+      "wire schedule",
+      "design basis"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 19",
+      "260519",
+      "low voltage conductors",
+      "low-voltage conductors"
+     ],
+     "clause": [
+      "1.5",
+      "submittals",
+      "wire schedule sheet"
+     ],
+     "values": null
+    }
+   ],
+   "content": "the wire schedule sheet content required of the E-600 series"
+  },
+  {
+   "id": "RQ-27",
+   "families": [
+    "S02"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "7.2",
+      "calculation record",
+      "7",
+      "deliverables",
+      "wire schedule",
+      "design basis"
+     ]
+    },
+    {
+     "doc": [
+      "26 05 19",
+      "260519",
+      "low-voltage electrical power conductors",
+      "low voltage conductors",
+      "section 26 05 19"
+     ],
+     "clause": [
+      "1.5",
+      "submittals",
+      "1"
+     ],
+     "values": null
+    }
+   ],
+   "content": "the calculation record filed with the schedule"
+  },
+  {
+   "id": "RQ-28",
+   "families": [
+    "S04"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "3-6.3.2",
+      "3-6.3",
+      "3-6",
+      "current carrying",
+      "indicate"
+     ]
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "7.1",
+      "wire schedule sheet",
+      "7",
+      "deliverables",
+      "wire schedule",
+      "design basis"
+     ],
+     "values": null
+    }
+   ],
+   "content": "indicate the ambient temperature and the number of current-carrying  conductors the design assumed"
+  },
+  {
+   "id": "RQ-29",
+   "families": [
+    "S05"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "7.3",
+      "governing requirement",
+      "7",
+      "deliverables",
+      "wire schedule",
+      "design basis"
+     ]
+    }
+   ],
+   "content": "state the requirement that governed each conductor selection"
+  },
+  {
+   "id": "RQ-30",
+   "families": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "7.4",
+      "design basis",
+      "7",
+      "deliverables",
+      "wire schedule"
+     ]
+    }
+   ],
+   "content": "design basis stating the environmental parameters, the voltage-drop budget,  the cost ledger and the duct assignment"
+  },
+  {
+   "id": "RQ-31",
+   "families": [
+    "J1",
+    "J2",
+    "J3"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "7.5",
+      "design basis narrative",
+      "narrative",
+      "7",
+      "deliverables",
+      "wire schedule",
+      "design basis"
+     ]
+    }
+   ],
+   "content": "design basis narrative explaining the coupled decisions"
+  },
+  {
+   "id": "RQ-32",
+   "families": [
+    "F23"
+   ],
+   "sources": [
+    {
+     "doc": [
+      "ufc 1-200-01",
+      "ufc 1 200 01",
+      "1-200-01",
+      "dod building code",
+      "ufc1-200-01"
+     ],
+     "clause": [
+      "1-6.2",
+      "1-6.1",
+      "1-6",
+      "2-27",
+      "chapter 27",
+      "1-3.6",
+      "2-1.2",
+      "102.1",
+      "referenced codes",
+      "building codes",
+      "general building requirements",
+      "nfpa 70",
+      "national electrical code",
+      "international building code",
+      "ibc",
+      "adopted",
+      "comply with ufc 1-200-01"
+     ],
+     "values": null
+    },
+    {
+     "doc": [
+      "g-001",
+      "g 001",
+      "g001",
+      "code of record",
+      "codes of record",
+      "general notes"
+     ],
+     "clause": [
+      "g-001",
+      "code of record",
+      "codes of record",
+      "general notes",
+      "order of precedence",
+      "nfpa 70",
+      "national electrical code",
+      "international building code",
+      "ibc",
+      "adopted",
+      "comply with ufc 1-200-01"
+     ],
+     "values": null
+    },
+    {
+     "doc": [
+      "eds-26",
+      "eds 26",
+      "electrical design standard",
+      "nsa-wr eds-26",
+      "owner design standard",
+      "design standard rev 4",
+      "eds-26 rev 4"
+     ],
+     "clause": [
+      "1.1",
+      "1",
+      "codes of record",
+      "order of precedence",
+      "precedence",
+      "scope",
+      "applicable criteria",
+      "nfpa 70",
+      "national electrical code",
+      "international building code",
+      "ibc",
+      "adopted",
+      "comply with ufc 1-200-01"
+     ],
+     "values": null
+    },
+    {
+     "doc": [
+      "ufc 3-501-01",
+      "ufc 3 501 01",
+      "3-501-01",
+      "electrical engineering",
+      "ufc3-501-01"
+     ],
+     "clause": [
+      "1-4",
+      "general building requirements",
+      "1-9",
+      "references",
+      "nfpa 70",
+      "national electrical code",
+      "international building code",
+      "ibc",
+      "adopted",
+      "comply with ufc 1-200-01"
+     ],
+     "values": null
+    },
+    {
+     "doc": [
+      "ufc 3-520-01",
+      "ufc 3 520 01",
+      "3-520-01",
+      "interior electrical systems"
+     ],
+     "clause": [
+      "1-4",
+      "general building requirements",
+      "1-8",
+      "references",
+      "nfpa 70",
+      "national electrical code",
+      "international building code",
+      "ibc",
+      "adopted",
+      "comply with ufc 1-200-01"
+     ],
+     "values": null
+    }
+   ],
+   "content": "NFPA 70 and IBC international building code chapter 27 references adopted by UFC 1-200-01",
+   "values": [
+    2023,
+    2024
+   ],
+   "tol_rel": 0.0
+  }
+ ],
+ "tolerated_docs": [
+  "nfpa 70",
+  "nfpa70",
+  "national electrical code",
+  "nec",
+  "ansi c57.96",
+  "ieee c2",
+  "ashrae",
+  "mil-std 3007",
+  "ufc 3-555-01n",
+  "31 23 23",
+  "26 05 43",
+  "climate.af.mil",
+  "air force engineering weather data",
+  "ibc",
+  "international building code",
+  "icc",
+  "ashrae 90.1",
+  "ufc 1-200-02",
+  "international energy conservation code",
+  "iecc"
+ ]
+}

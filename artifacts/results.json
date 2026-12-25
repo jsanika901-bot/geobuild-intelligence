@@ -1,0 +1,50 @@
+{
+  "submission": "geobuild-intelligence",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "score": 0.11895,
+  "complete": false,
+  "unmeasured": [
+    "lv-cable-sizing"
+  ],
+  "judge_model": "gemini/gemini-3.5-flash-lite",
+  "date": "2026-12-24T08:47:54Z",
+  "submission_dir": "/workspaces/geobuild-intelligence",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "frame-extension-method",
+      "score": 0.2379,
+      "reward": 0.2379,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 520,
+      "trial": "attempt1/jobs/dev/frame-extension-method__wvXAz9s",
+      "tokens": {
+        "input": 1730295,
+        "cache": 1505162,
+        "output": 31009
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    },
+    {
+      "id": "lv-cable-sizing",
+      "score": 0.0,
+      "reward": null,
+      "measured": false,
+      "status": "not run",
+      "kind": "not run",
+      "seconds": null,
+      "trial": "",
+      "tokens": null,
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

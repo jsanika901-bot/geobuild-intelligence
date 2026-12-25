@@ -1,0 +1,7 @@
+voltage_band_kv,min_clearance_ft
+up to 50,10
+over 50 to 200,15
+over 200 to 350,20
+over 350 to 500,25
+over 500 to 750,35
+over 750 to 1000,45

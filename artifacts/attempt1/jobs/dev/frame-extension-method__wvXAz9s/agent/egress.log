@@ -1,0 +1,163 @@
+{"t": 1798101476.218, "kind": "start", "allow": ["generativelanguage.googleapis.com:443"], "exceptions": [], "forward": "serve:8765"}
+{"t": 1798101485.342, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101486.662, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 19149, "bytes_down": 8634}
+{"t": 1798101486.982, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101488.111, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 23995, "bytes_down": 9030}
+{"t": 1798101488.276, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101489.026, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 26869, "bytes_down": 7745}
+{"t": 1798101489.162, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101489.88, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 40839, "bytes_down": 7925}
+{"t": 1798101490.021, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101496.805, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 44106, "bytes_down": 7041}
+{"t": 1798101496.867, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101516.201, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 44106, "bytes_down": 7385}
+{"t": 1798101516.213, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101525.368, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 44106, "bytes_down": 26992}
+{"t": 1798101525.434, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101528.056, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 25343, "bytes_down": 8400}
+{"t": 1798101528.29, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101530.2, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 28572, "bytes_down": 7892}
+{"t": 1798101530.407, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101532.214, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 29522, "bytes_down": 8412}
+{"t": 1798101532.417, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101535.146, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 33073, "bytes_down": 8728}
+{"t": 1798101535.329, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101537.261, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 34742, "bytes_down": 8266}
+{"t": 1798101537.454, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.115.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101539.203, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 42815, "bytes_down": 8431}
+{"t": 1798101539.387, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101540.677, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 44383, "bytes_down": 8427}
+{"t": 1798101540.911, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101542.325, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 54923, "bytes_down": 8108}
+{"t": 1798101542.457, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101544.012, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 68787, "bytes_down": 8836}
+{"t": 1798101544.204, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.115.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101549.447, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 76068, "bytes_down": 7521}
+{"t": 1798101549.452, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101551.703, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 76068, "bytes_down": 8106}
+{"t": 1798101551.891, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101553.473, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 77444, "bytes_down": 8208}
+{"t": 1798101553.663, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101557.828, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 78448, "bytes_down": 12544}
+{"t": 1798101558.058, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101559.786, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 91304, "bytes_down": 8223}
+{"t": 1798101559.971, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101561.793, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 95153, "bytes_down": 8903}
+{"t": 1798101561.979, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101564.878, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 99989, "bytes_down": 11620}
+{"t": 1798101565.082, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101566.974, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 105831, "bytes_down": 9022}
+{"t": 1798101567.195, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101568.66, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 108220, "bytes_down": 8312}
+{"t": 1798101568.868, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101571.141, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 110503, "bytes_down": 9952}
+{"t": 1798101571.375, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101576.846, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 114013, "bytes_down": 7508}
+{"t": 1798101576.852, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101592.322, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 114013, "bytes_down": 7308}
+{"t": 1798101592.328, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101622.85, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 114013, "bytes_down": 7465}
+{"t": 1798101622.855, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101625.233, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 114013, "bytes_down": 8376}
+{"t": 1798101625.426, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.115.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101629.843, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 115728, "bytes_down": 8615}
+{"t": 1798101630.04, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101634.07, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 117722, "bytes_down": 9769}
+{"t": 1798101634.269, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101637.981, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 121098, "bytes_down": 10549}
+{"t": 1798101638.174, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101640.54, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 125155, "bytes_down": 9040}
+{"t": 1798101640.734, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101644.453, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 127805, "bytes_down": 9084}
+{"t": 1798101644.675, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101647.294, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 130418, "bytes_down": 9642}
+{"t": 1798101647.523, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101653.051, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 133729, "bytes_down": 7505}
+{"t": 1798101653.056, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101668.491, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 133729, "bytes_down": 7351}
+{"t": 1798101668.496, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101670.83, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 133729, "bytes_down": 8944}
+{"t": 1798101671.026, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101677.133, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 136273, "bytes_down": 15167}
+{"t": 1798101677.326, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101683.263, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 146637, "bytes_down": 15179}
+{"t": 1798101683.473, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.115.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101686.67, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 157991, "bytes_down": 9788}
+{"t": 1798101686.863, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101690.197, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 161621, "bytes_down": 9894}
+{"t": 1798101690.417, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101693.471, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 166251, "bytes_down": 10515}
+{"t": 1798101693.629, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101699.076, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 170648, "bytes_down": 7440}
+{"t": 1798101699.081, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101714.537, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 170648, "bytes_down": 7487}
+{"t": 1798101714.543, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101745.093, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 170648, "bytes_down": 7509}
+{"t": 1798101745.102, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101752.522, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 170648, "bytes_down": 9983}
+{"t": 1798101752.723, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101758.205, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 174834, "bytes_down": 9974}
+{"t": 1798101758.236, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101769.693, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 178287, "bytes_down": 11455}
+{"t": 1798101769.838, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101773.492, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 189317, "bytes_down": 7884}
+{"t": 1798101773.673, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101790.28, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 190422, "bytes_down": 14495}
+{"t": 1798101790.457, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.115.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101795.234, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 213152, "bytes_down": 7987}
+{"t": 1798101795.517, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101810.426, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 214504, "bytes_down": 14631}
+{"t": 1798101810.586, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101815.831, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 237316, "bytes_down": 7991}
+{"t": 1798101816.093, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101822.439, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 238509, "bytes_down": 9232}
+{"t": 1798101822.65, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101828.305, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 242966, "bytes_down": 7412}
+{"t": 1798101828.309, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101843.792, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 242966, "bytes_down": 7443}
+{"t": 1798101843.799, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101874.334, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 242966, "bytes_down": 7430}
+{"t": 1798101874.34, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101880.033, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 242966, "bytes_down": 9022}
+{"t": 1798101880.216, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.112.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101884.533, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 245466, "bytes_down": 8242}
+{"t": 1798101884.839, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101890.8, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 246636, "bytes_down": 9910}
+{"t": 1798101890.98, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101900.007, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 250236, "bytes_down": 12868}
+{"t": 1798101900.017, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101905.328, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 21088, "bytes_down": 7321}
+{"t": 1798101905.332, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101911.227, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 21088, "bytes_down": 8815}
+{"t": 1798101911.397, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101917.752, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 23017, "bytes_down": 8072}
+{"t": 1798101917.925, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101923.857, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 24142, "bytes_down": 8202}
+{"t": 1798101924.095, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101929.994, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 25444, "bytes_down": 8346}
+{"t": 1798101930.173, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101935.825, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 28772, "bytes_down": 11124}
+{"t": 1798101936.004, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.117.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101941.154, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 39393, "bytes_down": 7779}
+{"t": 1798101941.333, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.115.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101946.674, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 40085, "bytes_down": 8137}
+{"t": 1798101946.942, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101952.353, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 41463, "bytes_down": 8702}
+{"t": 1798101952.545, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101958.333, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 43757, "bytes_down": 9486}
+{"t": 1798101958.472, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101962.557, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 48096, "bytes_down": 7776}
+{"t": 1798101962.749, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101967.385, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 48882, "bytes_down": 8329}
+{"t": 1798101967.576, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.116.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101972.47, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 52125, "bytes_down": 8950}
+{"t": 1798101972.628, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.113.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101976.953, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 55754, "bytes_down": 7930}
+{"t": 1798101977.167, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.119.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101983.215, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 56497, "bytes_down": 6930}
+{"t": 1798101983.22, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101987.064, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 56497, "bytes_down": 8228}
+{"t": 1798101987.306, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.114.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101992.165, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 58200, "bytes_down": 10599}
+{"t": 1798101992.428, "kind": "allowed", "method": "CONNECT", "host": "generativelanguage.googleapis.com", "port": 443, "address": "172.217.118.4", "reason": "declared", "sni": "generativelanguage.googleapis.com"}
+{"t": 1798101996.184, "kind": "closed", "host": "generativelanguage.googleapis.com", "port": 443, "bytes_up": 62665, "bytes_down": 9231}

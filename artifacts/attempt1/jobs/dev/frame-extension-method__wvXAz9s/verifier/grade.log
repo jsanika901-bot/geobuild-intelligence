@@ -1,0 +1,11 @@
+{
+  "task_id": "frame-extension-method",
+  "judge_model": "claude-opus-5-5",
+  "score_key": "combined_score",
+  "reward": 0.0946,
+  "exec_status": "ok",
+  "valid": 1.0,
+  "judge_status": null,
+  "judge_calls": 0
+}
+paper score 0.2379 -> /logs/verifier/grade.json

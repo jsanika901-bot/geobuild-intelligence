@@ -1,0 +1,15 @@
+zone_id,band,strip,x0_ft,x1_ft,y0_ft,y1_ft,area_sf,face_length_ft,exterior_face,stair_core,adjacent_zones
+Z-A-N,A,N,18.2,38.0,19.01,59.91,809.8,19.8,north,yes,Z-A-S;Z-B-N
+Z-A-S,A,S,18.2,38.0,59.91,99.17,777.3,19.8,south,no,Z-A-N;Z-B-S
+Z-B-N,B,N,38.0,68.0,19.01,59.91,1227.0,30.0,north,no,Z-A-N;Z-B-S;Z-C-N
+Z-B-S,B,S,38.0,68.0,59.91,99.17,1177.8,30.0,south,yes,Z-A-S;Z-B-N;Z-C-S
+Z-C-N,C,N,68.0,89.0,19.01,59.91,858.9,21.0,north,no,Z-B-N;Z-C-S;Z-D-N
+Z-C-S,C,S,68.0,89.0,59.91,99.17,824.5,21.0,south,no,Z-B-S;Z-C-N;Z-D-S
+Z-D-N,D,N,89.0,110.0,19.01,59.91,858.9,21.0,north,no,Z-C-N;Z-D-S;Z-E-N
+Z-D-S,D,S,89.0,110.0,59.91,99.17,824.5,21.0,south,no,Z-C-S;Z-D-N;Z-E-S
+Z-E-N,E,N,110.0,131.0,19.01,59.91,858.9,21.0,north,no,Z-D-N;Z-E-S;Z-F-N
+Z-E-S,E,S,110.0,131.0,59.91,99.17,824.5,21.0,south,yes,Z-D-S;Z-E-N;Z-F-S
+Z-F-N,F,N,131.0,152.0,19.01,59.91,858.9,21.0,north,no,Z-E-N;Z-F-S;Z-G-N
+Z-F-S,F,S,131.0,152.0,59.91,99.17,824.5,21.0,south,no,Z-E-S;Z-F-N;Z-G-S
+Z-G-N,G,N,152.0,176.03,19.01,59.91,982.8,24.03,north,no,Z-F-N;Z-G-S
+Z-G-S,G,S,152.0,176.03,59.91,99.17,943.4,24.03,south,no,Z-F-S;Z-G-N
