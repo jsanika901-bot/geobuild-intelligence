@@ -1,0 +1,9 @@
+{
+  "task": "lv-cable-sizing (IEC 60364-5-52 / IS 7098)",
+  "harness_version": "GEOBUILD_V2",
+  "model": "gemini-3.5-flash-lite",
+  "ground_truth_current_A": 139.12,
+  "selected_cable_mm2": 70,
+  "reported_voltage_drop_pct": 2.5635,
+  "verified_reward": 0.8
+}

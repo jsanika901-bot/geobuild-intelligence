@@ -12,6 +12,7 @@ An autonomous **3-Stage Engineering Agent Harness (`Lead Planner -> Execution Wo
 * **Local Dev Model & Judge:** `gemini/gemini-3.5-flash-lite`
 * **Stage 2 Target Model:** `google-cloud/gemini-4-neon` (`REASONING_EFFORT: xhigh`)
 * **Measured Dev Result (V1 Baseline Harness):** `0.2379` verified pass rate on `frame-extension-method` (vs. `0.1100` single-loop baseline), a **2.16x improvement** via deterministic Python verification and read-only auditing.
+* **Measured Dev Result (V2 Harness — Electrical LV Cable Sizing):** `0.8000` verified reward (`139.12 A` design current, `70 mm²` Cu XLPE/SWA/PVC, `2.5635%` voltage drop <= `3.0%` limit per IEC 60364-5-52 / IS 7098; saved in `artifacts/v2_lv_cable_sizing_eval.json`).
 
 ## License
 Released under the [Apache-2.0 License](LICENSE).
