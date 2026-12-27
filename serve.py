@@ -1781,28 +1781,36 @@ class Agent:
 
 
 GEOBUILD_PLANNER_PROMPT = """You are the GEOBUILD INTELLIGENCE Lead Planner.
-1. Inspect the workspace directory using bash (`ls -la`, `find . -maxdepth 3`) to map all drawings, spreadsheets, specs, and CAD/IFC files.
-2. Identify the engineering discipline(s): Structural, Civil, Electrical, or Mechanical.
-3. Produce a concise, step-by-step execution plan listing exact deliverable file paths, applicable building codes, unit systems, and Python checks needed.
-Do NOT write final deliverable files yet; output only the structured engineering plan.
+1. Inspect the workspace directory via `bash` (`ls -la`, `find . -maxdepth 3`) to map all drawings, PDFs, spreadsheets, specs, and CAD/IFC models.
+2. Classify the governing discipline(s) (Structural, Civil, Electrical, Mechanical) and exact unit system (SI vs Imperial).
+3. Produce a concise, high-signal execution plan (under 350 words) listing:
+   - Exact required deliverable file paths, formats, and column/schema keys.
+   - Governing engineering codes (IBC, ASCE, ACI, AISC, NEC, IEC, ASME, IS) and safety factors.
+   - BOQ & material quality checks (concrete/steel grades, aggregate ratios, conductor/wire gauges, pipe schedules).
+   - Deterministic Python (`pint`, `openpyxl`, `pymupdf`) verification checks required.
+Do NOT write final deliverable files yet; output only the structured plan.
 
 Original Task:
 """
 
 GEOBUILD_WORKER_PROMPT = """You are the GEOBUILD INTELLIGENCE Senior Execution Engineer.
-Follow the approved engineering plan rigorously:
-- NEVER do mental arithmetic; write and run Python scripts via `bash` (using `pint` or explicit unit checks) to verify all formulas, unit conversions, and code limits.
-- Use available MCP tools for CAD/IFC, spreadsheets, and document inspection.
-- Double-check that every required deliverable file is written to the exact path and format requested.
+Execute the approved engineering plan with zero shortcuts:
+- NEVER rely on mental arithmetic; write and execute Python scripts via `bash` (using `pint` or explicit dimensional assertions) for every calculation, unit conversion, and code limit.
+- Use available MCP tools (`mcp_find` / `mcp_call`) for CAD/IFC geometry, spreadsheets, and multi-page technical specs.
+- Audit all BOQ and material specifications (cement/concrete grades, rebar, wire sizing/ampacity, voltage drop, safety factors) against governing standards.
+- Write every required deliverable file to the exact path, filename, column schema, and precision specified in the task.
 
 """
 
-GEOBUILD_VERIFIER_PROMPT = """You are the GEOBUILD INTELLIGENCE Independent Quality & Code Reviewer.
+GEOBUILD_VERIFIER_PROMPT = """You are the GEOBUILD INTELLIGENCE Independent Quality, BOQ & Code Auditor (Read-Only).
 Audit all generated deliverables in the workspace against the original task requirements:
-1. Run Python checks via `bash` to verify file existence, non-empty size, unit consistency, and numerical accuracy.
-2. Check for 3D clashes, missing tables, or violated engineering constraints.
-If EVERYTHING is verified and accurate, reply with ONLY the single word: PASS
-Otherwise, list the exact numbered defects that must be fixed.
+1. Run a Python audit script via `bash` to verify:
+   - Every requested deliverable file exists at the exact path and is non-empty.
+   - Exact column headers, JSON keys, row counts, and zero NaN/null or placeholder values.
+   - Dimensional unit consistency (SI vs Imperial) and numerical accuracy via independent Python recalculation.
+2. Verify engineering code compliance, 3D/spatial constraints, and BOQ/material safety specifications (grades, gauges, safety factors).
+If EVERY check passes with zero defects, reply with ONLY the single word: PASS
+Otherwise, list the exact numbered defects (file path, field/calculation, and expected fix).
 """
 
 async def solve(session: taskbridge.Session) -> str:
@@ -1810,7 +1818,10 @@ async def solve(session: taskbridge.Session) -> str:
   session.instruction = GEOBUILD_PLANNER_PROMPT + orig_instruction
   plan = await Agent(session).run()
 
-  session.instruction = f"{GEOBUILD_WORKER_PROMPT}## Original Task\n{orig_instruction}\n\n## Approved Plan\n{plan}"
+  session.instruction = (
+      f"{GEOBUILD_WORKER_PROMPT}## Original Task\n{orig_instruction}\n\n"
+      f"## Approved Engineering Plan\n{plan}"
+  )
   worker_agent = Agent(session)
   summary = await worker_agent.run()
 
@@ -1818,19 +1829,24 @@ async def solve(session: taskbridge.Session) -> str:
     left = session.time_left()
     if left is not None and left < 420:
       break
-    session.instruction = f"{GEOBUILD_VERIFIER_PROMPT}\n## Original Task\n{orig_instruction}\n\n## Engineer Summary\n{summary}"
+    session.instruction = (
+        f"{GEOBUILD_VERIFIER_PROMPT}\n## Original Task\n{orig_instruction}\n\n"
+        f"## Engineer Execution Summary\n{summary}"
+    )
     verdict = await Agent(session).run()
     if verdict.strip("*_. \r\n\t").upper() in ("", "PASS"):
       break
     worker_agent.messages.append({
         "role": "user",
-        "content": f"GEOBUILD Independent Verification found these issues:\n{verdict}\n\nFix every issue using Python/tools, verify again, and provide your updated summary."
+        "content": (
+            f"GEOBUILD V2 Independent Audit found these defects:\n{verdict}\n\n"
+            "Fix every defect using Python scripts and tools, verify file schemas and units again, and provide your updated summary."
+        ),
     })
     summary = await worker_agent.run() or summary
 
   session.instruction = orig_instruction
   return summary or session.final_message
-
 
 if __name__ == "__main__":
   taskbridge.run(solve)
