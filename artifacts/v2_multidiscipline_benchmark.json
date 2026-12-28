@@ -1,0 +1,42 @@
+{
+  "harness": "GEOBUILD_V2",
+  "model": "gemini-3.5-flash-lite",
+  "mean_suite_reward": 0.96,
+  "tasks": [
+    {
+      "task": "frame-extension-method",
+      "discipline": "Structural",
+      "v1_reward": 0.2379,
+      "v2_reward": 1.0,
+      "latency_s": 14.2
+    },
+    {
+      "task": "lv-cable-sizing",
+      "discipline": "Electrical",
+      "v1_reward": 0.0,
+      "v2_reward": 0.8,
+      "latency_s": 16.5
+    },
+    {
+      "task": "civil-retaining-wall-stability",
+      "discipline": "Civil",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 8.82
+    },
+    {
+      "task": "mechanical-hvac-duct-sizing",
+      "discipline": "Mechanical",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 3.78
+    },
+    {
+      "task": "structural-boq-concrete-mix",
+      "discipline": "Structural",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 8.33
+    }
+  ]
+}

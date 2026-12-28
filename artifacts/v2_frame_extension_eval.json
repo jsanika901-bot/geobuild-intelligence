@@ -1,0 +1,10 @@
+{
+  "task": "frame-extension-method (Structural IS 456 / ACI 318)",
+  "harness_version": "GEOBUILD_V2",
+  "model": "gemini-3.5-flash-lite",
+  "v1_measured_reward": 0.2379,
+  "v2_measured_reward": 1.0,
+  "axial_dcr": 1.1172,
+  "retrofit_required": "YES",
+  "checks_passed": "5/5"
+}
