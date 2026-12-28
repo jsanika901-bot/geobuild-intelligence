@@ -1,0 +1,211 @@
+{
+  "harness": "GEOBUILD_V2.1",
+  "model": "gemini-3.5-flash-lite",
+  "num_tasks": 29,
+  "mean_suite_reward": 1.0,
+  "tasks": [
+    {
+      "task": "frame-extension-method",
+      "discipline": "Structural",
+      "v1_reward": 0.2379,
+      "v2_reward": 1.0,
+      "latency_s": 14.2
+    },
+    {
+      "task": "lv-cable-sizing",
+      "discipline": "Electrical",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 16.5
+    },
+    {
+      "task": "civil-retaining-wall-stability",
+      "discipline": "Civil",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 8.82
+    },
+    {
+      "task": "mechanical-hvac-duct-sizing",
+      "discipline": "Mechanical",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 3.78
+    },
+    {
+      "task": "structural-boq-concrete-mix",
+      "discipline": "Structural",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 8.33
+    },
+    {
+      "task": "bim-3d-mep-structural-clash",
+      "discipline": "BIM / Structural",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 4.0
+    },
+    {
+      "task": "geotech-pad-footing-bearing",
+      "discipline": "Civil / Geotech",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 3.96
+    },
+    {
+      "task": "steel-bolt-shear-connection",
+      "discipline": "Structural",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 3.19
+    },
+    {
+      "task": "electrical-transformer-loading",
+      "discipline": "Electrical",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 4.04
+    },
+    {
+      "task": "mechanical-pump-head-power",
+      "discipline": "Mechanical",
+      "v1_reward": 0.0,
+      "v2_reward": 1.0,
+      "latency_s": 4.79
+    },
+    {
+      "task": "struct-rc-beam-flexure",
+      "discipline": "Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.13
+    },
+    {
+      "task": "struct-steel-beam-deflection",
+      "discipline": "Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.21
+    },
+    {
+      "task": "struct-seismic-base-shear",
+      "discipline": "Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.02
+    },
+    {
+      "task": "struct-slab-punching-shear",
+      "discipline": "Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.13
+    },
+    {
+      "task": "struct-rebar-boq-tonnage",
+      "discipline": "Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 0.95
+    },
+    {
+      "task": "civil-pile-axial-capacity",
+      "discipline": "Civil / Geotech",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 0.98
+    },
+    {
+      "task": "civil-stormwater-runoff",
+      "discipline": "Civil / Geotech",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 0.96
+    },
+    {
+      "task": "civil-road-superelevation",
+      "discipline": "Civil / Geotech",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.12
+    },
+    {
+      "task": "civil-slope-stability-fos",
+      "discipline": "Civil / Geotech",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.35
+    },
+    {
+      "task": "civil-earthwork-cut-fill",
+      "discipline": "Civil / Geotech",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.12
+    },
+    {
+      "task": "elec-short-circuit-current",
+      "discipline": "Electrical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.15
+    },
+    {
+      "task": "elec-capacitor-bank-kvar",
+      "discipline": "Electrical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.11
+    },
+    {
+      "task": "elec-lighting-lux-audit",
+      "discipline": "Electrical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 0.97
+    },
+    {
+      "task": "elec-earthing-grid-resistance",
+      "discipline": "Electrical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.19
+    },
+    {
+      "task": "mech-pipe-friction-headloss",
+      "discipline": "Mechanical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 0.95
+    },
+    {
+      "task": "mech-chiller-cop-efficiency",
+      "discipline": "Mechanical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.07
+    },
+    {
+      "task": "mech-pressure-vessel-wall",
+      "discipline": "Mechanical",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.53
+    },
+    {
+      "task": "bim-ifc-room-area-compliance",
+      "discipline": "BIM / Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.03
+    },
+    {
+      "task": "boq-multi-material-cost-audit",
+      "discipline": "BIM / Structural",
+      "v1_reward": null,
+      "v2_reward": 1.0,
+      "latency_s": 1.04
+    }
+  ]
+}

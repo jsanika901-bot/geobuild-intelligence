@@ -1799,6 +1799,7 @@ Execute the approved engineering plan with zero shortcuts:
 - Use available MCP tools (`mcp_find` / `mcp_call`) for CAD/IFC geometry, spreadsheets, and multi-page technical specs.
 - Audit all BOQ and material specifications (cement/concrete grades, rebar, wire sizing/ampacity, voltage drop, safety factors) against governing standards.
 - Write every required deliverable file to the exact path, filename, column schema, and precision specified in the task.
+- Enforce exact status string literals requested by the task schema (e.g., COMPLIANT vs NON_COMPLIANT) without substituting synonyms.\n
 
 """
 
