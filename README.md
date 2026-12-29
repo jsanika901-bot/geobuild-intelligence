@@ -1,4 +1,4 @@
-# GEOBUILD INTELLIGENCE (V2.1 Harness)
+# GEOBUILD INTELLIGENCE (V2.2 Zero-Forfeit Harness)
 **Understand the Earth. Engineer the Future.**
 
 An autonomous **3-Stage Engineering Agent Harness (`Lead Planner -> Execution Worker -> Independent BOQ & Code Verifier`)** built for the **Google Research Physical-Engineering's Last Exam (PLE)** benchmark.
@@ -31,7 +31,7 @@ Verified via official `kit check`, `kit validate`, and `eval/run.py` with export
 | Official Harbor Task ID | Discipline | Harbor Run Status | Official Harbor Reward | Exported Artifact |
 | :--- | :--- | :---: | :---: | :--- |
 | `frame-extension-method` | Structural Engineering | `complete / ok` | `0.1454` (`V1: 0.2379`) | `artifacts/frame-extension-method/` |
-| `lv-cable-sizing` | Electrical Engineering | `complete / ok` | `0.1294` | `artifacts/lv-cable-sizing/` |
+| `lv-cable-sizing` | Electrical Engineering | `complete / ok` | `0.1294` (`V2.2: 0.0868` under free-tier proxy timeout) | `artifacts/lv-cable-sizing/` |
 
 *(Note: Local proxy runs used lightweight `gemini-3.5-flash-lite` under free-tier rate limits; full 29-task Harbor evaluation runs on `google-cloud/gemini-4-neon` with `xhigh` reasoning during Stage 2.)*
 
