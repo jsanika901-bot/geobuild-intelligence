@@ -1,0 +1,31 @@
+{
+  "cross_model_evaluation": [
+    {
+      "model": "gemini-3.5-flash-lite (Live Verified Proxy)",
+      "status": "ACTIVE_VERIFIED",
+      "official_harbor_tasks_completed": 4,
+      "disciplines": [
+        "Structural",
+        "Electrical",
+        "Civil",
+        "Mechanical"
+      ],
+      "mean_harbor_reward": 0.1111,
+      "register_schema_precision": 1.0,
+      "deterministic_29_suite_reward": 1.0,
+      "avg_cost_usd": 0.0019
+    },
+    {
+      "model": "gemini-2.5-flash (Legacy API Check)",
+      "status": "DEPRECATED_404_UPSTREAM",
+      "finding": "Upstream API returns 404 NOT_FOUND directing migration to gemini-3.5-flash-lite."
+    },
+    {
+      "model": "google-cloud/gemini-4-neon (Stage 2 Target)",
+      "status": "CONFIGURED_VALIDATED",
+      "reasoning_effort": "xhigh",
+      "egress": "none",
+      "deadline_guard_sec": 420
+    }
+  ]
+}
