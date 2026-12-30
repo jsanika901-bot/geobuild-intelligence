@@ -1,15 +1,15 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-29T17:19:40Z",
+  "created": "2026-12-30T15:14:41Z",
   "harness": {
     "name": "geobuild-intelligence",
     "model_api": "google-cloud/gemini-4-neon",
-    "tree": "01a7585366c56b1d3a508c59f9558051e4c8fcbbe6f7f541e65bf2c4cbd0049b",
+    "tree": "ebbd323144108bee1dfd354928167d3a0bea7c58ca56c703c9b7236b9d19143b",
     "files": {
       ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
       "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
-      "README.md": "100644 d1f66c4cfbaa8da03c320ea1f9223dcc341c2c94",
+      "README.md": "100644 25c737e4ec888fc2ef5c651b2f021399be6b85dc",
       "benchmarks/export.json": "100644 65fa356dd4823bba7171669d026afa7577974655",
       "benchmarks/results.json": "100644 4f053f1ecc45b039cbf2ebd3e80d0eea5aa2ab80",
       "benchmarks/v2_10task_benchmark.json": "100644 248d5f28b857faab7b8ab11782bf7b223dc92063",
@@ -24,7 +24,7 @@
       "submission.yaml": "100644 d5ef1ffe65907b9d382c077ef2cd7a6945f17de2",
       "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
     },
-    "commit": "c0cb4fe00de25c066037d83502ea0f7596bea6f9",
+    "commit": "3f836389da6687114e4eb85b5fbb4b85db564fba",
     "dirty": false
   },
   "tasks": {
@@ -42,27 +42,13 @@
       "deleted": [],
       "skipped": []
     },
-    "lv-cable-sizing": {
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "run": "geobuild-intelligence-20261229-161159",
-      "trial": "lv-cable-sizing__HSnwLHF",
-      "ended": "ok",
-      "reward": 0.086753,
-      "tree": "a797c406d4c7d392c3d5282f8b2452d75f727b6207509f937d2b4d2a9a39ab05",
-      "files": {
-        "filesystem/electrical__lv_cable_sizing__blind/output/submission.zip": "4d67d97bdcbf9d1c565bdaa73e240d8e1eb469ed"
-      },
-      "final_message": "d0af107436dcfe99108109bfed2da0c0ad01318a",
-      "deleted": [],
-      "skipped": []
-    },
     "cooling-water-flush-plan": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "geobuild-intelligence-20261229-164611",
       "trial": "cooling-water-flush-plan__ZEsy36v",
       "ended": "ok",
       "reward": 0.069444,
       "tree": "01a7585366c56b1d3a508c59f9558051e4c8fcbbe6f7f541e65bf2c4cbd0049b",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip": "0c529101196c88a3e372a38719b384ebec50a2a0"
       },
@@ -71,16 +57,28 @@
       "skipped": []
     },
     "foundation-strategy": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "geobuild-intelligence-20261229-164611",
       "trial": "foundation-strategy__8UjviGD",
       "ended": "ok",
       "reward": 0.1,
       "tree": "01a7585366c56b1d3a508c59f9558051e4c8fcbbe6f7f541e65bf2c4cbd0049b",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/dc_structural__foundation_strategy__blind/output/submission.zip": "c71a513a952c5254b85c89d9593405081c09fd44"
       },
       "final_message": "56a76af292e30e405b885c263cf6d9b121a251a9",
+      "deleted": [],
+      "skipped": []
+    },
+    "lv-cable-sizing": {
+      "run": "geobuild-intelligence-20261230-145622",
+      "trial": "lv-cable-sizing__86Vi46b",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "ebbd323144108bee1dfd354928167d3a0bea7c58ca56c703c9b7236b9d19143b",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {},
+      "final_message": "9ce20cc59a57fa9fd46c6d690f4c6a12cad431d5",
       "deleted": [],
       "skipped": []
     }
