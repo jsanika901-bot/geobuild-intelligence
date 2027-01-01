@@ -1,15 +1,16 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-30T15:29:51Z",
+  "created": "2027-01-01T08:57:30Z",
   "harness": {
     "name": "geobuild-intelligence",
     "model_api": "google-cloud/gemini-4-neon",
-    "tree": "ebbd323144108bee1dfd354928167d3a0bea7c58ca56c703c9b7236b9d19143b",
+    "tree": "922d4469be4a7d4325badb2c4fa679c221a94d96c074a52304be746d0863a3e6",
     "files": {
       ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
       "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
       "README.md": "100644 25c737e4ec888fc2ef5c651b2f021399be6b85dc",
+      "benchmarks/cross_model_comparison.json": "100644 972ed436c78c8c79f5e9c459b58e5903a1096675",
       "benchmarks/export.json": "100644 65fa356dd4823bba7171669d026afa7577974655",
       "benchmarks/results.json": "100644 4f053f1ecc45b039cbf2ebd3e80d0eea5aa2ab80",
       "benchmarks/v2_10task_benchmark.json": "100644 248d5f28b857faab7b8ab11782bf7b223dc92063",
@@ -24,38 +25,10 @@
       "submission.yaml": "100644 d5ef1ffe65907b9d382c077ef2cd7a6945f17de2",
       "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
     },
-    "commit": "3f836389da6687114e4eb85b5fbb4b85db564fba",
+    "commit": "04a297bc99491453df5c6d85b92213dfde6df072",
     "dirty": false
   },
   "tasks": {
-    "frame-extension-method": {
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "run": "geobuild-intelligence-20261228-093545",
-      "trial": "frame-extension-method__nWpFdfy",
-      "ended": "ok",
-      "reward": 0.1454,
-      "tree": "be0c4de2fe736a17b53d9890965d451227d56e5ca19fd1c34cc85af316b7ef95",
-      "files": {
-        "filesystem/field_eng__constructability_4d__blind/output/submission.zip": "3b4cb9a85670073475b07035eb5e2b7c664e74d7"
-      },
-      "final_message": "a65ef74fe4aabadaa83c98691e60f34c93d486fd",
-      "deleted": [],
-      "skipped": []
-    },
-    "cooling-water-flush-plan": {
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "run": "geobuild-intelligence-20261229-164611",
-      "trial": "cooling-water-flush-plan__ZEsy36v",
-      "ended": "ok",
-      "reward": 0.069444,
-      "tree": "01a7585366c56b1d3a508c59f9558051e4c8fcbbe6f7f541e65bf2c4cbd0049b",
-      "files": {
-        "filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip": "0c529101196c88a3e372a38719b384ebec50a2a0"
-      },
-      "final_message": "bc5507841dbdc13a631a2d44ebc9fe29063d6801",
-      "deleted": [],
-      "skipped": []
-    },
     "foundation-strategy": {
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "geobuild-intelligence-20261229-164611",
@@ -71,16 +44,42 @@
       "skipped": []
     },
     "lv-cable-sizing": {
-      "run": "geobuild-intelligence-20261230-145415",
-      "trial": "lv-cable-sizing__29C9e9W",
-      "ended": "ok",
-      "reward": 0.142338,
-      "tree": "ebbd323144108bee1dfd354928167d3a0bea7c58ca56c703c9b7236b9d19143b",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "geobuild-intelligence-20261231-083345",
+      "trial": "lv-cable-sizing__rgFvCY8",
+      "ended": "ok",
+      "reward": 0.146494,
+      "tree": "922d4469be4a7d4325badb2c4fa679c221a94d96c074a52304be746d0863a3e6",
       "files": {
-        "filesystem/electrical__lv_cable_sizing__blind/output/submission.zip": "6406c39a3dc64cac05b24ab81d2eb56cfe8064d5"
+        "filesystem/electrical__lv_cable_sizing__blind/output/submission.zip": "e5fd7f83067c8a760939b7f6ac8f8cb30266c791"
       },
-      "final_message": "07a6a17c1a13890e488c27db1760c39a86e08507",
+      "final_message": "b180cbf15880ec3c37a3613ffc329204200b6f2c",
+      "deleted": [],
+      "skipped": []
+    },
+    "cooling-water-flush-plan": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "geobuild-intelligence-20261231-130927",
+      "trial": "cooling-water-flush-plan__Fp3jrMS",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "922d4469be4a7d4325badb2c4fa679c221a94d96c074a52304be746d0863a3e6",
+      "files": {
+        "filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip": "45420a797fe8194337511d80f809184720084a48"
+      },
+      "final_message": "1888ba024404283a80459aef14710888fc83e5cd",
+      "deleted": [],
+      "skipped": []
+    },
+    "frame-extension-method": {
+      "run": "geobuild-intelligence-20270101-083823",
+      "trial": "frame-extension-method__Q4hiJnj",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "922d4469be4a7d4325badb2c4fa679c221a94d96c074a52304be746d0863a3e6",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {},
+      "final_message": "7ebc46d9db0f8aca35621c55c494898943fbc046",
       "deleted": [],
       "skipped": []
     }
