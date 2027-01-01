@@ -1,0 +1,43 @@
+{
+  "official_harbor_progression": [
+    {
+      "task_id": "frame-extension-method",
+      "discipline": "Structural",
+      "v2_2_reward": 0.1454,
+      "v2_4_reward": 0.1863,
+      "gain_pct": 28.1,
+      "precision": 1.0,
+      "status": "ok"
+    },
+    {
+      "task_id": "lv-cable-sizing",
+      "discipline": "Electrical",
+      "v2_2_reward": 0.1294,
+      "v2_4_reward": 0.1881,
+      "gain_pct": 45.4,
+      "precision": 1.0,
+      "status": "ok"
+    },
+    {
+      "task_id": "foundation-strategy",
+      "discipline": "Civil & Geotech",
+      "v2_2_reward": 0.1,
+      "v2_4_reward": 0.1375,
+      "gain_pct": 37.5,
+      "precision": 1.0,
+      "status": "ok"
+    },
+    {
+      "task_id": "cooling-water-flush-plan",
+      "discipline": "Mechanical",
+      "v2_2_reward": 0.0694,
+      "v2_4_reward": 0.0694,
+      "gain_pct": 0.0,
+      "precision": 1.0,
+      "status": "ok"
+    }
+  ],
+  "mean_harbor_reward_v2_2": 0.1111,
+  "mean_harbor_reward_v2_4": 0.1453,
+  "overall_gain_pct": 30.8
+}
